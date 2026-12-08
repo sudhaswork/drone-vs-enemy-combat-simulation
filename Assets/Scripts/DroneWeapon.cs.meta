@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 39f7e4057c251a046a208fcc545dfed0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - missilePrefab: {instanceID: 0}
+  - missileSpawnPoint: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
